@@ -1,20 +1,32 @@
 fn main() {
-    let computer_name :&str ="goktan";
-    let processor: &str ="Intel(R) Core(TM) i5-14500HX (2.60 GHz)";
-    let storage :u32 = 475;
-    let temperature :f64 = 50.34;
-    let ram :u32 =16;
-    let mut is_running :bool = true;
+    println!("===== SISTEM BILGILERI =====");
 
-    println!("Program çalışıyor {}", is_running);
-    println!("Sistem Bilgileri");
-    println!("Bilgisayar Adı: {}", computer_name );
-    println!("İşlemci: {}", processor);
-    println!("Depolama: {}", storage);
-    println!("Sıcaklık: {}", temperature);
-    println!("Ram: {}", ram);
+    show_computer_name("goktan");
+    show_processor("Intel Core i5-14500HX");
+    show_ram(16);
+    show_storage(475);
 
-    is_running = false;
+    let total = calculate_sum(16, 475);
 
-    println!("Program kapatıldı {}", is_running);
+    println!("RAM + Depolama: {}", total);
+}
+
+fn show_computer_name(name: &str) {
+    println!("Bilgisayar Adi: {}", name);
+}
+
+fn show_processor(processor: &str) {
+    println!("Islemci: {}", processor);
+}
+
+fn show_ram(ram: u32) {
+    println!("RAM: {} GB", ram);
+}
+
+fn show_storage(storage: u32) {
+    println!("Depolama: {} GB", storage);
+}
+
+fn calculate_sum(number1: u32, number2: u32) -> u32 {
+    number1 + number2
 }
