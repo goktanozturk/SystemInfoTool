@@ -6,13 +6,9 @@ fn main() {
     show_ram(16);
     show_storage(475);
     show_temperature(36.5);
-    calculate_average(31.69, 69.31);
-
 
     let average = calculate_average(31.69, 69.31);
     println!("Ortalama: {}", average);
-
-
 
     let total = calculate_sum(16, 475);
 
